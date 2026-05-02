@@ -3,4 +3,5 @@ def total_calc(bill_amount, tip_perc=9):
     total = round(total, 2)
     print(f"Please pay ${total}")
 
+
 total_calc(999)
